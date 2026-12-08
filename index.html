@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALTRIVO Technologies — Accelerating Intelligence. Engineering Tomorrow.</title>
+<meta name="description" content="ALTRIVO Technologies is a software engineering and AI solutions company turning ideas into intelligent, scalable and reliable digital products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+:root{--bg:#071A35;--navy:#101D35;--cyan:#20D4D2;--blue:#3478F6;--cloud:#F4F7FB;--text:#fff;--mute:#AFC2DA;--body:#52647C;--line:rgba(175,194,218,.18);
+--grad:linear-gradient(120deg,#20D4D2,#3478F6);--h:'Space Grotesk',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--b);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--h);line-height:1.1;margin:0;letter-spacing:-.02em}
+p{margin:0}a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.tag{font:500 13px var(--m);color:var(--cyan)}
+.light{background:var(--cloud);color:#0B1B33}.light .tag{color:#0E8E9B}.light p.lead{color:var(--body)}
+section{padding:112px 0}
+h2{font-size:clamp(32px,4.4vw,52px);max-width:16em}
+.lead{max-width:40em;margin-top:20px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:8px;font:600 15px var(--b);border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn.p{background:var(--grad);color:#04122A}.btn.p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(32,212,210,.28)}
+.btn.s{border-color:var(--line);color:#fff}.btn.s:hover{border-color:var(--cyan)}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(7,26,53,.96);box-shadow:0 1px 0 var(--line),0 12px 32px rgba(0,0,0,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:38px;height:38px}
+.logo b{display:block;font:700 19px/1 var(--h);letter-spacing:.12em}
+.logo small{display:block;font:500 9px/1.6 var(--m);letter-spacing:.32em;color:var(--mute)}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;align-items:center}
+nav a,.dd>button{font:500 15px var(--b);color:var(--mute);background:none;border:0;cursor:pointer;padding:6px 0}
+nav a:hover,.dd>button:hover{color:#fff}
+.dd{position:relative}
+.dd .menu{position:absolute;top:100%;left:-16px;min-width:230px;background:var(--navy);border:1px solid var(--line);border-radius:10px;padding:8px;display:none;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.dd:hover .menu,.dd:focus-within .menu,.dd.open .menu{display:block}
+.menu a{display:block;padding:10px 12px;border-radius:6px}.menu a:hover{background:rgba(32,212,210,.08)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;color:#fff;cursor:pointer}
+@media(max-width:940px){
+ .burger{display:block}
+ nav{position:fixed;inset:76px 0 0;background:var(--bg);padding:24px;transform:translateX(100%);transition:transform .3s;overflow:auto}
+ nav.open{transform:none}
+ nav ul{flex-direction:column;align-items:flex-start;gap:6px}
+ nav a,.dd>button{font-size:22px;font-family:var(--h);color:#fff;padding:10px 0}
+ .dd .menu{display:block;position:static;background:none;border:0;box-shadow:none;padding:0 0 0 12px}
+ .nav .btn.hd{display:none}
+}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden;background:radial-gradient(900px 600px at 78% 40%,rgba(52,120,246,.2),transparent 70%),radial-gradient(600px 400px at 60% 70%,rgba(32,212,210,.1),transparent 70%),var(--bg)}
+#net{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(42px,6.2vw,80px);font-weight:700}
+.hero h1 span{display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin-top:26px;max-width:34em;color:var(--mute);font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.mark{justify-self:center;width:min(100%,380px);aspect-ratio:1;position:relative;display:grid;place-items:center}
+.mark::before{content:"";position:absolute;inset:8%;border:1px solid var(--line);border-radius:50%}
+.mark::after{content:"";position:absolute;inset:-4%;border:1px dashed rgba(32,212,210,.25);border-radius:50%;animation:spin 60s linear infinite}
+.mark svg{width:62%;filter:drop-shadow(0 0 40px rgba(32,212,210,.35))}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.mark{order:-1;width:200px}}
+/* trust */
+.vp{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid #D5DEEA}
+.vp div{padding:28px 24px 0 0}.vp div+div{padding-left:24px;border-left:1px solid #D5DEEA}
+.vp h3{font-size:21px;margin-bottom:10px;color:#0B1B33}.vp p{color:var(--body);font-size:15px}
+@media(max-width:860px){.vp{grid-template-columns:1fr 1fr}.vp div:nth-child(3){border-left:0;padding-left:0}.vp div{padding-bottom:24px}}
+@media(max-width:520px){.vp{grid-template-columns:1fr}.vp div+div{border-left:0;padding-left:0;border-top:1px solid #D5DEEA;margin-top:0}}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:60px}
+.card{background:var(--navy);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden}
+.card:nth-child(1){grid-column:span 7}.card:nth-child(2){grid-column:span 5;background:linear-gradient(160deg,#10284d,#101D35)}
+.card:nth-child(3){grid-column:span 5}.card:nth-child(4){grid-column:span 7;background:linear-gradient(200deg,#0e2a46,#101D35)}
+.card svg.ic{width:100%;height:84px;margin-bottom:8px}
+.card h3{font-size:26px}.card p{color:var(--mute);font-size:15.5px}
+.caps{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:4px 0 8px}
+.caps li{font:400 12px var(--m);color:var(--cyan);border:1px solid rgba(32,212,210,.3);border-radius:6px;padding:4px 9px}
+.card a.go{margin-top:auto;font-weight:600;color:#fff;border-bottom:1px solid var(--cyan);align-self:flex-start;padding-bottom:2px}
+@media(max-width:860px){.card:nth-child(n){grid-column:span 12}}
+/* diagram */
+.flow{margin-top:56px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:12px}
+.steps::before{content:"";position:absolute;left:12%;right:12%;top:27px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--blue));opacity:.5}
+.st{background:none;border:0;color:var(--mute);cursor:pointer;text-align:center;font:500 15px var(--b);padding:0 6px;position:relative}
+.st i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--navy);border:2px solid var(--line);font:500 14px var(--m);font-style:normal;transition:.25s}
+.st[aria-selected=true]{color:#fff}.st[aria-selected=true] i{border-color:var(--cyan);box-shadow:0 0 0 6px rgba(32,212,210,.14);color:var(--cyan)}
+.panel{margin-top:36px;padding:32px;border:1px solid var(--line);border-radius:16px;background:rgba(16,29,53,.7);display:grid;grid-template-columns:1fr 1fr;gap:32px;min-height:170px}
+.panel h3{font-size:26px}.panel p{color:var(--mute)}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;font:400 14px var(--m);color:var(--cyan)}
+@media(max-width:720px){.steps{grid-template-columns:1fr 1fr;row-gap:24px}.steps::before{display:none}.panel{grid-template-columns:1fr}}
+/* why */
+.why{display:grid;grid-template-columns:5fr 7fr;gap:72px;margin-top:0}
+.why ol{margin:0;padding:0;list-style:none;border-top:1px solid #D5DEEA}
+.why li{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid #D5DEEA}
+.why li b{font:600 20px var(--h);color:#0B1B33}.why li span{color:var(--body);font-size:15.5px}
+@media(max-width:900px){.why{grid-template-columns:1fr;gap:40px}.why li{grid-template-columns:1fr;gap:6px}}
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:56px}
+.ind div{background:var(--bg);padding:30px 26px;min-height:190px;transition:background .25s}
+.ind div:hover{background:var(--navy)}
+.ind svg{width:30px;height:30px;stroke:var(--cyan);fill:none;stroke-width:1.6;margin-bottom:22px}
+.ind h3{font-size:20px;margin-bottom:8px}.ind p{font-size:14px;color:var(--mute);line-height:1.55}
+@media(max-width:900px){.ind{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ind{grid-template-columns:1fr}}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(6,1fr);margin-top:56px;border-bottom:2px solid #D5DEEA}
+.tl button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 4px 18px;cursor:pointer;font:600 17px var(--h);color:#7F90A8;text-align:left;transition:.2s}
+.tl button small{display:block;font:400 12px var(--m);margin-bottom:4px}
+.tl button[aria-selected=true]{color:#0B1B33;border-color:var(--blue)}
+.tlp{padding:36px 0 0;max-width:46em;min-height:150px}
+.tlp h3{font-size:28px;color:#0B1B33}.tlp p{color:var(--body);margin-top:12px}
+@media(max-width:720px){.tl{grid-template-columns:repeat(3,1fr)}}
+/* insights */
+.ins{display:grid;grid-template-columns:7fr 5fr;gap:32px;margin-top:56px}
+.art{border-top:1px solid var(--line);padding:22px 0}
+.art.f{grid-row:span 3;border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;background:var(--navy)}
+.art.f .viz{height:260px;background:radial-gradient(circle at 70% 30%,rgba(52,120,246,.5),transparent 60%),linear-gradient(135deg,#0b2a52,#101D35)}
+.art.f .viz svg{width:100%;height:100%}
+.art.f div.t{padding:28px}
+.art h3{font-size:22px;margin:8px 0}.art.f h3{font-size:30px}.art p{color:var(--mute);font-size:15px}
+.samp{font:400 12px var(--m);color:#F5C36A}
+@media(max-width:860px){.ins{grid-template-columns:1fr}.art.f{grid-row:auto}}
+/* cta */
+.final{text-align:center;background:radial-gradient(700px 360px at 50% 100%,rgba(32,212,210,.18),transparent 70%),var(--navy);border-top:1px solid var(--line)}
+.final h2{margin:0 auto}.final .lead{margin:20px auto 0}.final .cta{justify-content:center}
+/* footer */
+footer{background:#050f20;padding:72px 0 36px;font-size:15px;color:var(--mute)}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:40px}
+footer h4{font:600 15px var(--h);color:#fff;margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}footer a:hover{color:#fff}
+.ph{font:400 13px var(--m);color:#7F90A8}
+.nl{display:flex;gap:8px;margin-top:12px}
+.nl input{flex:1;min-width:0;background:var(--navy);border:1px solid var(--line);border-radius:8px;color:#fff;padding:12px;font:400 15px var(--b)}
+.nl button{padding:12px 16px}
+.fb{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:14px}
+@media(max-width:860px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fg{grid-template-columns:1fr}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20D4D2"/><stop offset="1" stop-color="#3478F6"/></linearGradient>
+<symbol id="a" viewBox="0 0 100 100"><path d="M50 6 94 92H71L50 48 29 92H6z" fill="url(#g)"/><path d="M36 74h28l-5-12H41z" fill="#071A35"/></symbol></defs></svg>
+
+<header id="hd"><div class="wrap nav">
+ <a class="logo" href="#top" aria-label="ALTRIVO Technologies home"><svg aria-hidden="true"><use href="#a"/></svg><span><b>ALTRIVO</b><small>TECHNOLOGIES</small></span></a>
+ <button class="burger" id="bg" aria-expanded="false" aria-controls="nv" aria-label="Open menu">☰</button>
+ <nav id="nv" aria-label="Primary"><ul>
+  <li><a href="#top">Home</a></li><li><a href="#why">About</a></li>
+  <li class="dd"><button aria-haspopup="true">Services ▾</button><div class="menu"><a href="#services">Software Development</a><a href="#services">Artificial Intelligence</a><a href="#services">Cloud &amp; DevOps</a><a href="#services">Quality Engineering</a></div></li>
+  <li><a href="#industries">Industries</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Careers</a></li><li><a href="#contact">Contact</a></li>
+  <li><a class="btn p hd" href="#contact">Let’s Talk</a></li></ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+ <canvas id="net" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div>
+   <p class="tag">Software · AI · Cloud · Quality</p>
+   <h1 id="h1" style="margin-top:18px">Accelerating Intelligence. <span>Engineering Tomorrow.</span></h1>
+   <p>We engineer intelligent software, AI-powered applications and scalable digital solutions that help businesses innovate faster and move forward with confidence.</p>
+   <div class="cta"><a class="btn p" href="#contact">Start a Project</a><a class="btn s" href="#services">Explore Our Expertise</a></div>
+  </div>
+  <div class="mark" role="img" aria-label="ALTRIVO geometric A symbol (placeholder for supplied logo)"><svg viewBox="0 0 100 100"><use href="#a"/></svg></div>
+ </div>
+</section>
+
+<section class="light" aria-labelledby="t1"><div class="wrap">
+ <p class="tag">Our approach to technology</p>
+ <h2 id="t1" style="margin-top:12px">Technology Built Around Your Next Big Move.</h2>
+ <p class="lead">ALTRIVO combines software engineering, artificial intelligence and quality-driven execution, so the products we build are intelligent, dependable and ready to grow with your business.</p>
+ <div class="vp">
+  <div><h3>Engineering Excellence</h3><p>Clean architecture and disciplined craft behind every release.</p></div>
+  <div><h3>Intelligent Innovation</h3><p>AI applied where it measurably improves the work.</p></div>
+  <div><h3>Quality-Driven Delivery</h3><p>Testing and validation built in from the first sprint.</p></div>
+  <div><h3>Scalable Solutions</h3><p>Foundations that hold up as demand and ambition increase.</p></div>
+ </div>
+</div></section>
+
+<section id="services" aria-labelledby="s1"><div class="wrap">
+ <p class="tag">Services</p>
+ <h2 id="s1" style="margin-top:12px">Four disciplines. One engineering team.</h2>
+ <div class="svc">
+  <article class="card"><svg class="ic" viewBox="0 0 240 84" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 20 12 42l28 22M200 20l28 22-28 22M140 10 100 74"/></svg>
+   <h3>Software Development</h3><p>Custom web and mobile applications, enterprise platforms, SaaS products, APIs and system integrations.</p>
+   <ul class="caps"><li>Web apps</li><li>Mobile</li><li>SaaS</li><li>APIs</li><li>Integrations</li></ul><a class="go" href="#contact">Discuss software development</a></article>
+  <article class="card"><svg class="ic" viewBox="0 0 240 84" fill="none" stroke="url(#g)" stroke-width="2.5" aria-hidden="true"><path d="M30 60 80 24l50 30 40-36 40 30M80 24v-12M130 54v22M170 18v34"/><g fill="#071A35"><circle cx="30" cy="60" r="7"/><circle cx="80" cy="24" r="7"/><circle cx="130" cy="54" r="7"/><circle cx="170" cy="18" r="7"/><circle cx="210" cy="48" r="7"/></g></svg>
+   <h3>Artificial Intelligence</h3><p>Generative AI, LLM applications, RAG systems, agentic AI, intelligent automation and AI integrations.</p>
+   <ul class="caps"><li>Generative AI</li><li>RAG</li><li>AI agents</li><li>Automation</li></ul><a class="go" href="#contact">Discuss AI solutions</a></article>
+  <article class="card"><svg class="ic" viewBox="0 0 240 84" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M60 62h110a22 22 0 0 0 4-43 32 32 0 0 0-60-6 26 26 0 0 0-54 49z"/><path d="M20 78h200" stroke-dasharray="2 8"/></svg>
+   <h3>Cloud &amp; DevOps</h3><p>Cloud-native architecture, CI/CD pipelines, infrastructure automation and platform engineering.</p>
+   <ul class="caps"><li>Cloud-native</li><li>CI/CD</li><li>IaC</li><li>Platform engineering</li></ul><a class="go" href="#contact">Discuss cloud &amp; DevOps</a></article>
+  <article class="card"><svg class="ic" viewBox="0 0 240 84" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 44 14 14 24-30M90 20h130M90 44h130M90 68h90"/></svg>
+   <h3>Quality Engineering</h3><p>Automation frameworks, API and performance testing, AI application testing and enterprise QA consulting.</p>
+   <ul class="caps"><li>Test automation</li><li>API testing</li><li>Performance</li><li>AI testing</li></ul><a class="go" href="#contact">Discuss quality engineering</a></article>
+ </div>
+</div></section>
+
+<section style="background:var(--navy)" aria-labelledby="d1"><div class="wrap">
+ <p class="tag">How the pieces fit</p>
+ <h2 id="d1" style="margin-top:12px">Intelligence Meets Engineering.</h2>
+ <p class="lead">AI, software engineering and automation work as one system. Select a stage to see how a challenge becomes an outcome.</p>
+ <div class="flow">
+  <div class="steps" role="tablist" aria-label="From challenge to outcome" id="fs"></div>
+  <div class="panel" id="fp" role="tabpanel" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<section class="light" id="why" aria-labelledby="w1"><div class="wrap why">
+ <div><p class="tag">Why ALTRIVO</p><h2 id="w1" style="margin-top:12px">A partner that thinks in systems.</h2><p class="lead">Six principles shape how we scope, build and support every engagement.</p></div>
+ <ol>
+  <li><b>AI-first thinking</b><span>We start by asking where intelligence can change the outcome, not where it can decorate the product.</span></li>
+  <li><b>Strong engineering foundations</b><span>Maintainable code, clear interfaces and architecture that survives its second year.</span></li>
+  <li><b>Quality embedded throughout</b><span>Validation is part of every stage of delivery, not a gate at the end.</span></li>
+  <li><b>Scalable architecture</b><span>Designed for growth in users, data and complexity from day one.</span></li>
+  <li><b>Business-focused solutions</b><span>Every technical decision traces back to a measurable business outcome.</span></li>
+  <li><b>Long-term partnership</b><span>We stay accountable after launch, through iteration and scale.</span></li>
+ </ol>
+</div></section>
+
+<section id="industries" aria-labelledby="i1"><div class="wrap">
+ <p class="tag">Industries</p>
+ <h2 id="i1" style="margin-top:12px">Built for the way your sector works.</h2>
+ <div class="ind" id="ig"></div>
+</div></section>
+
+<section class="light" aria-labelledby="p1"><div class="wrap">
+ <p class="tag">Our approach</p>
+ <h2 id="p1" style="margin-top:12px">Six stages from idea to scale.</h2>
+ <div class="tl" id="tl" role="tablist" aria-label="Delivery stages"></div>
+ <div class="tlp" id="tp" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="insights" aria-labelledby="n1"><div class="wrap">
+ <p class="tag">Insights</p>
+ <h2 id="n1" style="margin-top:12px">Perspectives on intelligent engineering.</h2>
+ <p class="samp" style="margin-top:14px">Sample content: titles are placeholders; no authors, dates or findings have been published.</p>
+ <div class="ins">
+  <article class="art f"><div class="viz"><svg viewBox="0 0 400 260" fill="none" stroke="url(#g)" stroke-width="1.5" aria-hidden="true"><path d="M30 200 120 120l90 50 80-90 80 40M120 120V50M210 170v60M290 80V30"/><g fill="#071A35"><circle cx="30" cy="200" r="8"/><circle cx="120" cy="120" r="8"/><circle cx="210" cy="170" r="8"/><circle cx="290" cy="80" r="8"/><circle cx="370" cy="120" r="8"/></g></svg></div>
+   <div class="t"><span class="samp">Sample article</span><h3>How Agentic AI Is Transforming Business Operations</h3><p>How autonomous, tool-using AI agents change the shape of everyday operational work.</p></div></article>
+  <article class="art"><span class="samp">Sample article</span><h3>Building Production-Ready RAG Applications</h3><p>What it takes to move retrieval-augmented generation from demo to dependable.</p></article>
+  <article class="art"><span class="samp">Sample article</span><h3>Why Quality Engineering Matters in AI Development</h3><p>Testing probabilistic systems calls for new methods and clear evaluation criteria.</p></article>
+  <article class="art"><span class="samp">Sample article</span><h3>Modern Software Architecture for Scalable Businesses</h3><p>Architectural choices that keep growth affordable.</p></article>
+ </div>
+</div></section>
+
+<section class="final" id="contact" aria-labelledby="c1"><div class="wrap">
+ <h2 id="c1">Have an Ambitious Idea? Let’s Engineer It.</h2>
+ <p class="lead">Let’s discuss how intelligent technology and exceptional engineering can help your business move forward.</p>
+ <div class="cta"><a class="btn p" href="#contact">Start a Conversation</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><a class="logo" href="#top" aria-label="ALTRIVO home"><svg aria-hidden="true"><use href="#a"/></svg><span><b>ALTRIVO</b><small>TECHNOLOGIES</small></span></a>
+   <p style="margin-top:18px;max-width:22em">Software engineering and AI solutions that turn ideas into intelligent, scalable and reliable digital products.</p></div>
+  <div><h4>Services</h4><ul><li><a href="#services">Software Development</a></li><li><a href="#services">Artificial Intelligence</a></li><li><a href="#services">Cloud &amp; DevOps</a></li><li><a href="#services">Quality Engineering</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#why">About</a></li><li><a href="#industries">Industries</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Careers</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Stay informed</h4>
+   <form class="nl" onsubmit="event.preventDefault();document.getElementById('nm').textContent='Newsletter sign-up is not connected yet. A backend integration is required.'">
+    <label class="sr" for="em">Email address</label><input id="em" type="email" placeholder="Email address" autocomplete="email" required><button class="btn p" type="submit">Subscribe</button></form>
+   <p class="ph" id="nm" role="status" style="margin-top:10px"></p></div>
+ </div>
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const hd=$('#hd'),nv=$('#nv'),bg=$('#bg');
+const sc=()=>hd.classList.toggle('solid',scrollY>40);sc();addEventListener('scroll',sc,{passive:true});
+bg.onclick=()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰';document.body.style.overflow=o?'hidden':''};
+nv.addEventListener('click',e=>{if(e.target.closest('a')&&nv.classList.contains('open'))bg.click()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nv.classList.contains('open'))bg.click()});
+
+function tabs(host,panel,items,btn,fill){
+ items.forEach((it,i)=>{const b=document.createElement('button');b.setAttribute('role','tab');b.id=host.id+i;b.innerHTML=btn(it,i);b.className=host.id=='fs'?'st':'';
+  b.onclick=()=>sel(i);b.onkeydown=e=>{if(e.key==='ArrowRight')sel((i+1)%items.length,1);if(e.key==='ArrowLeft')sel((i+items.length-1)%items.length,1)};host.appendChild(b)});
+ function sel(i,f){[...host.children].forEach((b,j)=>{b.setAttribute('aria-selected',i==j);b.tabIndex=i==j?0:-1});panel.setAttribute('aria-labelledby',host.id+i);panel.innerHTML=fill(items[i]);if(f)host.children[i].focus()}
+ sel(0)}
+tabs($('#fs'),$('#fp'),[
+ ['Business Challenges','Every engagement starts with a real constraint: slow processes, scattered data, products that can’t keep up.',['Manual, repetitive workflows','Siloed data and systems','Pressure to ship faster']],
+ ['Intelligent Systems','AI models, agents and automation are applied where they add measurable value, with evaluation built in.',['LLM and RAG applications','AI agents and orchestration','Intelligent automation']],
+ ['Engineered Solutions','Robust software and cloud foundations turn intelligent capability into dependable products.',['APIs and integrations','Cloud-native architecture','CI/CD and quality gates']],
+ ['Business Outcomes','Success is defined up front and tracked after launch, so technology stays tied to results.',['Faster delivery cycles','More reliable operations','A platform ready to scale']]],
+ (t,i)=>`<i>${i+1}</i>${t[0]}`,t=>`<div><h3>${t[0]}</h3><p style="margin-top:12px">${t[1]}</p></div><ul>${t[2].map(x=>`<li>› ${x}</li>`).join('')}</ul>`);
+
+tabs($('#tl'),$('#tp'),[
+ ['Discover','We learn your business, users and constraints before proposing anything.'],
+ ['Define','Goals, scope and success measures are agreed and written down.'],
+ ['Architect','Technical design, data flows and AI strategy are shaped for scale and security.'],
+ ['Engineer','Iterative builds with regular demos and code that is reviewed and tested.'],
+ ['Validate','Functional, performance and AI evaluation testing confirm the solution is ready.'],
+ ['Scale','Release, monitoring and continuous improvement as your needs grow.']],
+ (t,i)=>`<small>Stage ${i+1}</small>${t[0]}`,t=>`<h3>${t[0]}</h3><p>${t[1]}</p>`);
+
+const I=[['FinTech','Secure, compliant-ready platforms for financial products.','M3 10 12 4l9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18'],
+['Healthcare','Digital tools that streamline care and administration.','M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z'],
+['Retail & E-commerce','Commerce platforms and personalisation at scale.','M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0'],
+['Education','Learning platforms that adapt to every learner.','M2 9 12 4l10 5-10 5zM6 12v5c3 2 9 2 12 0v-5'],
+['Logistics','Visibility and automation across supply chains.','M2 7h12v10H2zM14 10h5l3 3v4h-8M6 19a2 2 0 1 0 0 .1M18 19a2 2 0 1 0 0 .1'],
+['SaaS & Technology','Multi-tenant products built to scale.','M3 5h18v11H3zM8 20h8M12 16v4'],
+['Professional Services','Automation for knowledge-intensive firms.','M4 8h16v11H4zM9 8V5h6v3M4 13h16']];
+$('#ig').innerHTML=I.map(x=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${x[2]}"/></svg><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
+
+/* hero network */
+(()=>{const c=$('#net'),x=c.getContext('2d'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let w,h,P=[];
+function rs(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;const n=Math.min(70,Math.floor(w*h/22000));P=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
+function dr(){x.clearRect(0,0,w,h);for(const p of P){if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}}
+ for(let i=0;i<P.length;i++){for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y);if(d<150){x.strokeStyle=`rgba(32,212,210,${.22*(1-d/150)})`;x.beginPath();x.moveTo(P[i].x,P[i].y);x.lineTo(P[j].x,P[j].y);x.stroke()}}
+ x.fillStyle='rgba(52,120,246,.8)';x.beginPath();x.arc(P[i].x,P[i].y,2,0,7);x.fill()}
+ if(!rm)requestAnimationFrame(dr)}
+rs();dr();addEventListener('resize',()=>{rs();if(rm)dr()})})();
+</script>
+</body>
+</html>
